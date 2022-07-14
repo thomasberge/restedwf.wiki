@@ -13,3 +13,5 @@ Import the package to get access to all of its objects. There should be no need 
 ```dart
 import 'package:restedwf/rested.dart';
 ```
+
+If you plan to use RestedWF to create web pages then installing RestedScript is also recommended. See more [here](https://github.com/thomasberge/rested_script).
